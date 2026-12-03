@@ -18,8 +18,8 @@ from agentward.evaluator import (
     classify_risk,
 )
 
-st.set_page_config(page_title="AgentWard v3", layout="wide")
-st.title("AgentWard v3")
+st.set_page_config(page_title="AgentWard Final", layout="wide")
+st.title("AgentWard Final")
 st.caption("Decision-support dashboard · Observe-only analysis")
 
 st.info(

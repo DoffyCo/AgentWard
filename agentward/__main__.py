@@ -50,7 +50,7 @@ def analyze(input_file: str, output_file: str | None = None) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="AgentWard v3 - Analyze ADOP security records"
+        description="AgentWard Final - Analyze ADOP security records"
     )
 
     subparsers = parser.add_subparsers(dest="command")

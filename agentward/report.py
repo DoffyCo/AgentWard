@@ -34,7 +34,7 @@ def generate_report(records: list[dict[str, Any]], findings: list[dict[str, Any]
 
     lines = [
         "=" * 60,
-        "AgentWard v3 Decision-Support Assessment",
+        "AgentWard Final Decision-Support Assessment",
         "=" * 60,
         "",
         f"ADOP Session: {session_id}",
