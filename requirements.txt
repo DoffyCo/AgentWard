@@ -1,0 +1,20 @@
+# AgentWard Final - Project Requirements
+
+# System Requirements:
+# Python 3.11 or newer
+# Git (for repository setup and reference session extraction)
+
+# ADOP Requirements:
+# ADOP testbed (adop-cyse)
+# ADOP JSONL activity records
+# ADOP resource classification file (testbed-repo/resource-tags.json)
+
+# External Python Dependencies:
+streamlit==1.66.1
+
+# Standard Library:
+# Policy evaluation, report generation, SHA-256 hashing,
+# JSONL processing, and unit testing use Python's standard library.
+
+# Ollama and an active ADOP session are not required
+# when analyzing previously recorded ADOP activity.
